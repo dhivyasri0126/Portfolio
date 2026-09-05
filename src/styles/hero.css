@@ -414,6 +414,13 @@
 .contact-form {
   display: grid;
   gap: 1rem;
+  margin-top: 1.2rem;
+}
+
+.contact-form-row {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
 }
 
 .contact-form label {
@@ -430,6 +437,16 @@
   background: rgba(255,255,255,0.06);
   border: 1px solid var(--border);
   color: var(--text);
+}
+
+.contact-submit-btn {
+  justify-content: center;
+  width: fit-content;
+}
+
+.form-status {
+  color: var(--secondary);
+  font-weight: 600;
 }
 
 .contact-card {
@@ -549,6 +566,10 @@
 
   .connect-actions {
     flex-direction: column;
+  }
+
+  .contact-form-row {
+    grid-template-columns: 1fr;
   }
 
   .social-connect-btn {

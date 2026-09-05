@@ -1,7 +1,8 @@
 export const profile = {
   name: "Dhivyasri M",
   role: "Java Full Stack Developer",
-  resume: "/Dhivyasri_M_Resume.pdf",
+  resume: "/Dhivyasri_M.pdf",
+  contactEmail: "dhivyasri0126@gmail.com",
 
   socials: {
     github: "https://github.com/dhivyasri0126",
@@ -54,7 +55,7 @@ export const profile = {
 
     {
       title: "Local Service Connection",
-      type: "Django + PostgreSQL",
+      type: "MERN Stack",
       image: "/projects/lsa_1.jpeg",
       description:
         "A marketplace-style platform that connects local service seekers with service providers through booking, authentication, ratings, and reviews.",
@@ -64,7 +65,7 @@ export const profile = {
         "Ratings & Reviews",
         "Search and filtering",
       ],
-      stack: ["Django", "PostgreSQL", "Python"],
+      stack: ["MongoDB", "Express.js", "React.js", "Node.js"],
       github: "https://github.com/dhivyasri0126/LocalConnect",
       demo: "",
     },

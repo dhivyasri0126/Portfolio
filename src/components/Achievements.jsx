@@ -2,7 +2,7 @@ import { motion } from "framer-motion";
 import { FaTrophy, FaMedal, FaCertificate } from "react-icons/fa6";
 
 const achievements = [
-  { icon: <FaTrophy />, title: "200+ LeetCode Problems", detail: "Strong algorithmic thinking and problem-solving discipline." },
+  { icon: <FaTrophy />, title: "250+ LeetCode Problems", detail: "Strong algorithmic thinking and problem-solving discipline." },
   { icon: <FaMedal />, title: "National Finalist", detail: "National Entrepreneurship Challenge, IIT Bombay." },
   { icon: <FaCertificate />, title: "NPTEL Elite + Silver", detail: "Recognized for excellence in advanced learning milestones." },
   { icon: <FaCertificate />, title: "Full Stack Development Certification", detail: "Hands-on development training across modern web stacks." },

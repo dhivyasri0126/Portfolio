@@ -24,12 +24,6 @@ const highlights = [
   },
 ];
 
-const facts = [
-  "Solved 200+ LeetCode problems with a focus on clean problem-solving patterns.",
-  "Comfortable across frontend, backend, and database layers of a full-stack application.",
-  "A strong believer in writing maintainable code and shipping delightful products.",
-];
-
 function About() {
   return (
     <section id="about" className="section-shell">
@@ -53,14 +47,6 @@ function About() {
           </div>
         </motion.div>
 
-        <motion.div className="glass-card about-facts" initial={{ opacity: 0, y: 30 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true, amount: 0.2 }} transition={{ delay: 0.1 }}>
-          <h3>Fun facts</h3>
-          <ul>
-            {facts.map((fact) => (
-              <li key={fact}>{fact}</li>
-            ))}
-          </ul>
-        </motion.div>
       </div>
     </section>
   );
