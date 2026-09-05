@@ -555,7 +555,7 @@
 }
 
 @media (max-width: 768px) {
-  .hero {
+  .hero.section-shell {
     min-height: auto;
     align-items: start;
     padding-top: 8rem;
